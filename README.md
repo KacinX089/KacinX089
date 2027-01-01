@@ -1,4 +1,3 @@
 ## Hi Developers
-Im kevin, thirtd year student of Computer enginering from te National university of Asuncion
-I love learn and build meaningfull thinks
+I'm Kevin, a third-year Computer Engineering student at the National University of Asunción. I love learning and building meaningful things.
 
